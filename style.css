@@ -1,0 +1,84 @@
+:root{
+--bg:#fff;
+--accent:#ff7ab6;
+--muted:#f2f2f7;
+--text:#682a58;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial}
+
+
+.container{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+padding:20px;
+background:linear-gradient(180deg,#ffd6ea 0%, #ffd7f2 60%);
+}
+
+
+.header-area{width:100%;max-width:420px;margin-bottom:18px;text-align:center}
+.header-area h1{font-size:28px;color:var(--accent);margin:0;font-weight:800;letter-spacing:1px}
+
+
+.center-area{flex:1;display:flex;align-items:center;justify-content:center;width:100%;max-width:420px}
+.circle-btn{
+width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#ffd7ec,#f076b7 60%,#e061a9);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(255,136,200,0.18);cursor:pointer;transition:transform .22s ease;user-select:none}
+.circle-btn:active{transform:scale(.98)}
+.circle-btn .label{font-size:18px;color:#fff;font-weight:700;pointer-events:none}
+.circle-btn.clicked{animation:pop .46s ease}
+@keyframes pop{0%{transform:scale(1)}30%{transform:scale(1.12)}100%{transform:scale(1)}}
+
+
+.footer-note{font-size:12px;color:#666;margin-top:20px;text-align:center}
+
+
+.cat-page{
+min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:28px 16px;padding-top:64px;overflow:hidden;background:linear-gradient(180deg,#ffd6ea 0%, #ffd7f2 60%);
+}
+.scene{position:relative;max-width:720px;width:100%;height:70vh;display:flex;align-items:center;justify-content:center}
+.cloud{position:absolute;border-radius:999px;opacity:.95}
+.cloud.c1{width:220px;height:80px;left:8%;top:8%;background:linear-gradient(180deg,#fff,#ffe9f6)}
+.cloud.c2{width:320px;height:110px;right:4%;top:14%;background:linear-gradient(180deg,#fff,#fff0f7)}
+.cloud.c3{width:160px;height:60px;left:40%;top:2%;background:linear-gradient(180deg,#fff,#fff1f8)}
+.cat-holder{z-index:5;display:flex;flex-direction:column;align-items:center;gap:12px}
+.headline{font-size:26px;font-weight:800;color:#7a0b3a;text-align:center;text-shadow:0 2px 4px rgba(255,255,255,0.5)}
+.cat-shadow{width:180px;height:18px;border-radius:50%;background:rgba(0,0,0,0.08);filter:blur(6px);margin-top:8px}
+@media (max-width:420px){
+.circle-btn{width:130px;height:130px}
+.label{font-size:16px}
+.cloud.c2{display:none}
+}
+a:focus, button:focus, input:focus{outline:3px solid rgba(255,122,160,0.18);outline-offset:3px}
+
+.fade-in {
+  animation: fadeIn 0.6s ease forwards;
+}
+.fade-out {
+  animation: fadeOut 0.5s ease forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeOut {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-10px); }
+}
+
+/* ======= Mačička – animovaný chvost ======= */
+
+.cat-tail {
+  transform-origin: 155px 120px; /* bod pripojenia k telu – uprav podľa tvojej mačičky */
+  animation: wagTail 2s ease-in-out infinite;
+}
+
+@keyframes wagTail {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(8deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-8deg); }
+  100% { transform: rotate(0deg); }
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mačička so srdiečkom</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="cat-page fade-in">
+<div class="scene">
+<div class="cloud c1" aria-hidden="true"></div>
+<div class="cloud c2" aria-hidden="true"></div>
+<div class="cloud c3" aria-hidden="true"></div>
+
+
+<div class="cat-holder" role="main">
+<div class="headline">ĽUUUBIM ŤAAAA</div>
+
+
+<!-- Krajsia vektorová mačička -->
+<svg width="260" height="260" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<radialGradient id="furGrad" cx="50%" cy="30%" r="70%">
+<stop offset="0%" stop-color="#ffeaf5"/>
+<stop offset="100%" stop-color="#ffc9e2"/>
+</radialGradient>
+<radialGradient id="heartGrad" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#ff84b6"/>
+<stop offset="100%" stop-color="#ff4a94"/>
+</radialGradient>
+</defs>
+
+<path class="cat-tail" d="M155 120 q45 -30 25 50" fill="none" stroke="#f59dc8" stroke-width="6" stroke-linecap="round"/>
+<!-- telo -->
+<ellipse cx="130" cy="180" rx="70" ry="60" fill="url(#furGrad)" stroke="#f59dc8" stroke-width="3"/>
+
+<!-- hlava -->
+<circle cx="130" cy="100" r="55" fill="url(#furGrad)" stroke="#f59dc8" stroke-width="3"/>
+
+<!-- ušká -->
+<polygon points="90,68 110,30 125,68" fill="#ffe2f2" stroke="#f59dc8" stroke-width="3"/>
+<polygon points="170,68 150,30 135,68" fill="#ffe2f2" stroke="#f59dc8" stroke-width="3"/>
+<!-- oči -->
+<ellipse cx="110" cy="98" rx="7" ry="9" fill="#6e0f38"/>
+<ellipse cx="150" cy="98" rx="7" ry="9" fill="#6e0f38"/>
+<!-- nosík -->
+<circle cx="130" cy="110" r="4" fill="#ff5ea4"/>
+<!-- ústo -->
+<path d="M126 116 Q130 122 134 116" stroke="#e05c8d" stroke-width="2" fill="none" stroke-linecap="round"/>
+<!-- líčka -->
+<circle cx="105" cy="114" r="6" fill="#ffbad5" opacity="0.8"/>
+<circle cx="155" cy="114" r="6" fill="#ffbad5" opacity="0.8"/>
+
+<!-- labky držia srdiečko -->
+<g transform="translate(0,12)">
+<ellipse cx="100" cy="160" rx="16" ry="12" fill="#ffe2f2" stroke="#f59dc8" stroke-width="2"/>
+<ellipse cx="160" cy="160" rx="16" ry="12" fill="#ffe2f2" stroke="#f59dc8" stroke-width="2"/>
+</g>
+
+
+<!-- srdiečko -->
+<path d="M130 135 C118 110 85 115 97 140 C106 158 130 170 130 170 C130 170 154 158 163 140 C175 115 142 110 130 135 Z" fill="url(#heartGrad)" stroke="#d64c89" stroke-width="2"/>
+</svg>
+
+
+<div class="cat-shadow" aria-hidden="true"></div>
+</div>
+</div>
+</body>
+</html>

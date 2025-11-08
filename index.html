@@ -1,0 +1,52 @@
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Prekvapenie</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<main class="container">
+<div class="header-area">
+<h1>PREKVAPENIE</h1>
+</div>
+
+
+<div class="center-area">
+<div id="circle" class="circle-btn" role="button" tabindex="0" aria-pressed="false">
+<div class="label">Stlač ma</div>
+</div>
+</div>
+
+
+<div class="footer-note">Optimalizované pre mobilné zariadenia • Otvorte v prehliadači na mobile</div>
+</main>
+
+
+<script>
+const circle = document.getElementById('circle');
+
+function animateCircle() {
+  circle.classList.remove('clicked');
+  void circle.offsetWidth;
+  circle.classList.add('clicked');
+}
+
+// klik na kruh → animácia + prechod
+circle.addEventListener('click', () => {
+  animateCircle();
+  document.body.classList.add('fade-out');
+  setTimeout(() => {
+    window.location.href = 'cat.html';
+  }, 400);
+});
+
+// na načítaní fade-in
+window.addEventListener('DOMContentLoaded', () => {
+  document.body.classList.add('fade-in');
+});
+</script>
+
+</body>
+</html>
